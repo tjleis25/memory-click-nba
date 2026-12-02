@@ -1,4 +1,7 @@
+
 # memory-click-nba
+
+🏀 **Play the Game:** [Memory Click NBA – Live Demo](https://tjleis25.github.io/memory-click-nba/)
 * Test your memory by playing Memory Click NBA, the memory game for NBA enthusiasts. 
 * The goal is to click all 12 images of an NBA card without clicking the same card twice. 
 * If you click the same card twice, your score reverts back to zero and you will have to start over.
